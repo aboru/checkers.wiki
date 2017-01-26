@@ -1,3 +1,3 @@
 * [[User Guide|User-Guide]]
-<!-- * Developer Guide -->
-<!-- * Documentation -->
+* [[Developer Guide|Developer-Guide]]
+<!-- * Documentation-->
