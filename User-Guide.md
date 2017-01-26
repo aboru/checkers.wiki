@@ -1,5 +1,3 @@
-# User Guide
-
 This guide is meant to give a quick overview of how to run the application and play the game.
 
 ### Building and Running
