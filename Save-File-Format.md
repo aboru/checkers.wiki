@@ -18,6 +18,8 @@ This is a slight format change that might be the style in which the same informa
 
 ### Version 1.0.0
 
+* `.save.chk`
+
 > version: [major].[minor].[patch]   
 > board: [board-state]
 
